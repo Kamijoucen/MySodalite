@@ -52,6 +52,7 @@ MySodalite 是一款仅支持深色模式的 [Obsidian](https://obsidian.md/) �
 - macOS 隐藏边框模式下也显示 24px 标题条，状态栏放在标题条右侧，与 Windows、Linux 保持一致。
 - macOS 交通灯按钮移到标题条内，窗口标题从按钮右侧开始显示。
 - 修复 macOS 右侧栏开关与状态栏重叠的问题。
+- 为右侧状态栏保留鼠标交互，避免同步光效将禁止拖动的区域扩展到整个标题条。
 - 主题更名为 MySodalite，移除标题栏中的原作者链接。
 
 更早版本的更新记录请查看 [原项目](https://github.com/tomzorz/Sodalite)。
