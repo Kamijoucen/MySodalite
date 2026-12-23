@@ -186,6 +186,8 @@ body.is-popout-modal .titlebar-text {
 .status-bar {
     inset-block: 0 auto;
     inset-inline-end: 136px;
+    /* it sits on the draggable title strip, which would swallow its clicks */
+    -webkit-app-region: no-drag;
 }
 
 .mod-macos .status-bar {
